@@ -1,0 +1,1 @@
+O sistema será baseado em uma loja online , nela poderá ser vendidos diversos tipos de mangás com os mais variados gêneros. O usuário poderá olhar todos os produtos disponíveis mas se desejar comprá-los deverá estar cadastrado no sistema.
